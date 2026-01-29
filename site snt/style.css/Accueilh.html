@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title> Tout savoir sur l'endurance — Le Mans & Nürburgring</title>
+  <style>
+    :root{
+      --accent:#ff6b2c;
+      --accent2:#ffb347;
+      --muted:#fff5e6;
+      --card-bg:rgba(43, 24, 12, 0.85);
+      --max-width:980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Segoe UI", Arial, Helvetica, sans-serif;
+      color:var(--muted);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      background:url("image endurence.jpg") center/cover fixed no-repeat;
+      position:relative;
+    }
+
+    /* Overlay assombri pour la lisibilité */
+    body::before{
+      content:"";
+      position:fixed;
+      top:0;left:0;right:0;bottom:0;
+      background:rgba(20,10,0,0.6);
+      backdrop-filter:blur(3px);
+      z-index:-1;
+    }
+
+    header{
+      background:linear-gradient(90deg, var(--accent) 0%, var(--accent2) 100%);
+      color:white;
+      box-shadow:0 2px 6px rgba(0,0,0,0.3);
+    }
+    header .bar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0.75rem 1rem;
+    }
+    header h1{
+      margin:0;
+      font-size:1.3rem;
+      letter-spacing:1px;
+    }
+    nav{
+      display:flex;
+      gap:0.6rem;
+      flex-wrap:wrap;
+    }
+    nav a{
+      color:white;
+      text-decoration:none;
+      padding:0.4rem 0.8rem;
+      border-radius:6px;
+      background:rgba(255,255,255,0.1);
+      transition:background 0.3s;
+    }
+    nav a:hover{background:rgba(255,255,255,0.3);}
+    nav a.active{
+      background:white;
+      color:var(--accent);
+      font-weight:bold;
+    }
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+    main{padding:1rem}
+
+    .card{
+      background:var(--card-bg);
+      padding:1.2rem;
+      border-radius:10px;
+      margin:1.2rem 0;
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow:0 3px 10px rgba(0,0,0,0.3);
+      transition:transform 0.2s ease;
+    }
+    .card:hover{transform:translateY(-3px);}
+    .hero{
+      background:linear-gradient(180deg, rgba(255,107,44,0.25), transparent);
+      text-align:center;
+    }
+    h2{
+      color:#fff;
+      margin-top:0;
+      text-shadow:0 2px 4px rgba(0,0,0,0.5);
+    }
+    ul{padding-left:1.1rem}
+    footer{
+      padding:1.5rem 0;
+      text-align:center;
+      color:#ffe6cc;
+      font-size:0.9rem;
+      background:linear-gradient(90deg, var(--accent) 0%, var(--accent2) 100%);
+      margin-top:2rem;
+    }
+
+    figure{margin:0}
+    img{
+      width:100%;
+      border-radius:10px;
+      margin-top:0.5rem;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      transition:transform 0.3s;
+    }
+    img:hover{transform:scale(1.03);}
+    figcaption{
+      font-size:0.85rem;
+      text-align:center;
+      color:#ffe0b3;
+      margin-top:0.3rem;
+    }
+
+    .menu-toggle{
+      display:none;
+      background:transparent;
+      border:0;
+      color:white;
+      font-size:1.4rem;
+    }
+    @media (max-width:800px){
+      nav{
+        position:fixed;
+        top:56px;left:0;right:0;
+        background:rgba(40,20,5,0.96);
+        flex-direction:column;
+        padding:1rem;
+        display:none;
+      }
+      nav.show{display:flex;}
+      .menu-toggle{display:inline-block;}
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:1rem;
+    }
+    @media (max-width:700px){.grid{grid-template-columns:1fr;}}
+    .small{font-size:0.95rem;color:#ffe0b3}
+    a.link{color:var(--accent2);text-decoration:none;font-weight:bold}
+    /* --- MODE NUIT --- */
+body.night {
+  background: #111; /* fond sombre */
+  color: #ffe6cc;   /* texte clair */
+}
+
+body.night header {
+  background: #222; /* header sombre */
+}
+
+body.night nav {
+  background: rgba(30,30,30,0.95);
+}
+
+body.night nav a {
+  color: #ffe6cc;
+  background: rgba(255,255,255,0.05);
+}
+
+body.night nav a.active {
+  color: #ffb347; /* garde accent jaune/orange */
+  background: rgba(255,255,255,0.2);
+}
+
+body.night .card {
+  background: rgba(20,20,20,0.85);
+  border: 1px solid rgba(255,255,255,0.05);
+  color: #ffe6cc;
+}
+
+body.night .hero {
+  background: linear-gradient(180deg, rgba(255,107,44,0.1), transparent);
+}
+
+body.night h2, body.night figcaption {
+  color: #ffb347; /* conserve le orange-jaune pour titres */
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar container">
+      <h1>🏁 Course d'endurance</h1>
+      <button class="menu-toggle" aria-label="Menu" id="menuBtn">☰</button>
+      <nav id="mainNav" aria-label="Navigation principale">
+        <a href="#accueil" class="active">Accueil</a>
+        <a href="Page 2.html">Histoire</a>
+        <a href="page 3.html">pilotes</a>
+        <a href="page 4.html">règles</a>
+        <a href="#circuits">Circuits</a>
+      </nav>
+    </div>
+  </header>
+  
+  
+
+ 
+
+      
+  <main class="container" id="page">
+    <section id="accueil" class="hero card">
+      <h2>🔥 Endurance automobile — Le Mans & Nürburgring 🔥</h2>
+      <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Visualisation 3D du circuit</title>
+<style>
+  body { margin: 0; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<!-- Three.js depuis CDN fiable -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.154.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.154.0/examples/js/controls/OrbitControls.js"></script>
+
+<script>
+  // 1️⃣ Scène, caméra, rendu
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x111111);
+
+  const camera = new THREE.PerspectiveCamera(75, window.innerWidth/window.innerHeight, 0.1, 1000);
+  camera.position.set(0, 50, 100);
+
+  const renderer = new THREE.WebGLRenderer({antialias:true});
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  document.body.appendChild(renderer.domElement);
+
+  // 2️⃣ Contrôle avec la souris
+  const controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+
+  // 3️⃣ Lumière
+  const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+  scene.add(ambientLight);
+
+  const dirLight = new THREE.DirectionalLight(0xffffff, 0.8);
+  dirLight.position.set(50, 100, 50);
+  scene.add(dirLight);
+
+  // 4️⃣ Sol (piste)
+  const trackGeometry = new THREE.PlaneGeometry(200, 100);
+  const trackMaterial = new THREE.MeshStandardMaterial({color:0x333333});
+  const track = new THREE.Mesh(trackGeometry, trackMaterial);
+  track.rotation.x = -Math.PI/2;
+  scene.add(track);
+
+  // 5️⃣ Ligne représentant le circuit
+  const points = [
+    new THREE.Vector3(-80,0,-40),
+    new THREE.Vector3(-40,0,-20),
+    new THREE.Vector3(0,0,0),
+    new THREE.Vector3(40,0,20),
+    new THREE.Vector3(80,0,40),
+    new THREE.Vector3(60,0,60),
+    new THREE.Vector3(0,0,50),
+    new THREE.Vector3(-60,0,40),
+    new THREE.Vector3(-80,0,-40) // boucle
+  ];
+  const circuitGeometry = new THREE.BufferGeometry().setFromPoints(points);
+  const circuitMaterial = new THREE.LineBasicMaterial({color:0xff6b2c, linewidth:2});
+  const circuitLine = new THREE.Line(circuitGeometry, circuitMaterial);
+  scene.add(circuitLine);
+
+  // 6️⃣ Voiture (point) qui peut se déplacer
+  const carGeometry = new THREE.BoxGeometry(4,2,2);
+  const carMaterial = new THREE.MeshStandardMaterial({color:0xff0000});
+  const car = new THREE.Mesh(carGeometry, carMaterial);
+  car.position.copy(points[0]);
+  scene.add(car);
+
+  let t = 0;
+  function animateCar() {
+    const idx = Math.floor(t) % points.length;
+    const nextIdx = (idx+1) % points.length;
+    car.position.lerpVectors(points[idx], points[nextIdx], t % 1);
+    t += 0.01;
+  }
+
+  // 7️⃣ Animation
+  function animate() {
+    requestAnimationFrame(animate);
+    controls.update();
+    animateCar();
+    renderer.render(scene, camera);
+  }
+
+  animate();
+
+  // 8️⃣ Adapter à la taille de la fenêtre
+  window.addEventListener('resize', ()=>{
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+</script>
+</body>
+      
+      <p class="small">Explore les épreuves mythiques où la passion, la vitesse et la résistance se rencontrent.</p>
+      <figure>
+        <img src="https://www.ilpiacenza.it/~media/horizontal-hi/43491972622232/hypercar-ferrari-af-corse-2.jpg" alt="Départ des 24 Heures du Mans">
+        <figcaption>Le départ légendaire des 24 Heures du Mans.</figcaption>
+      </figure>
+    </section>
+    
+
+    <section id="histoire" class="card">
+      <h2>Histoire des courses d'endurance</h2>
+      <p>Depuis le début du 20ᵉ siècle, les courses d’endurance défient les pilotes et les constructeurs sur des circuits longs et exigeants. Ces épreuves ont forgé les plus grandes innovations automobiles.</p>
+      <div class="grid">
+	  <a href="Page 2.html">En savoir plus</a>
+        <figure>
+          <img src="https://radiosports.fr/wp-content/uploads/2025/06/80f44acd-f8ad-4b76-9ae8-5be86dd225e0-1-2048x934.png" alt="Plan du circuit du Mans">
+          <figcaption>Le circuit du Mans — 13,6 km d’histoire et de gloire.</figcaption>
+        </figure>
+        <figure>
+		
+          <img src="https://cdn.motor1.com/images/mgl/kpQ6M/s3/nordschleife.jpg" alt="Plan du Nürburgring">
+          <figcaption>La Nordschleife — 20,8 km de virages, de dénivelés et de défis.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pilotes" class="card">
+      <h2>Pilotes et voitures de légende</h2>
+      <p>Des héros de la vitesse et des machines emblématiques qui ont marqué la piste pour toujours.</p>
+      <div class="grid">
+	  <a href="page 3.html">En savoir plus</a>
+        <figure>
+          <img src="https://www.carscoops.com/wp-content/uploads/2019/08/750edbf9-ford_gt40_lemans_copy_00.jpg" alt="Ford GT40">
+          <figcaption>Ford GT40 — victorieuse au Mans dans les années 60.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://cdn.motor1.com/images/mgl/AkQvwP/s1/steven-mcqueen-s-porsche-917k-hero-car.jpg" alt="Porsche 917K">
+          <figcaption>Porsche 917K — icône des années 70.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://www.audicafe.it/wp-content/uploads/2017/05/34141195383_35e8d6abf5_o.jpg" alt="Audi R8 LMP">
+          <figcaption>Audi R8 LMP — reine des années 2000.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://preview.redd.it/toyota-gazoo-racing-toyota-gr010-hybrid-hypercar-of-v0-lhc9s9xuryw91.jpg?auto=webp&s=aa8bf53b48336bb96be359836b77ad58845fbe92" alt="Toyota GR010">
+          <figcaption> Toyota GR010  — la puissance hybride moderne.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="regles" class="card">
+      <h2>Règles et format</h2>
+      <ul>
+        <li>Plusieurs pilotes se relaient sur une même voiture.</li>
+        <li>Sécurité maximale : harnais, arceau, extincteur embarqué.</li>
+        <li>Pénalités en cas d’infraction ou de conduite dangereuse.</li>
+		<a href="page 3.html">En savoir plus</a>
+      </ul>
+    </section>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Météo – Nürburgring</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        :root{
+            --accent:#ff6b2c;
+            --accent2:#ffb347;
+            --card-bg:rgba(43, 24, 12, 0.85);
+            --text:#fff5e6;
+        }
+
+        body{
+            margin:0;
+            font-family:"Segoe UI", Arial, sans-serif;
+            color:var(--text);
+            background:url("image endurence.jpg") center/cover fixed no-repeat;
+        }
+
+        body::before{
+            content:"";
+            position:fixed;
+            inset:0;
+            background:rgba(20,10,0,0.65);
+            backdrop-filter:blur(3px);
+            z-index:-1;
+        }
+
+        header{
+            background:linear-gradient(90deg,var(--accent),var(--accent2));
+            padding:1rem;
+            text-align:center;
+            color:white;
+        }
+
+        main{
+            max-width:800px;
+            margin:2rem auto;
+            padding:1rem;
+        }
+
+        .card{
+            background:var(--card-bg);
+            border-radius:12px;
+            padding:1.5rem;
+            box-shadow:0 6px 15px rgba(0,0,0,0.5);
+        }
+
+        h2{
+            text-align:center;
+            margin-top:0;
+        }
+
+        .meteo-frame{
+            width:100%;
+            height:300px;
+            border:none;
+            border-radius:10px;
+            margin-top:1rem;
+        }
+
+        .explain{
+            margin-top:1rem;
+            font-size:0.95rem;
+            opacity:0.9;
+            text-align:center;
+        }
+
+        footer{
+            margin-top:2rem;
+            text-align:center;
+            font-size:0.9rem;
+            opacity:0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌦️ Météo du Nürburgring</h1>
+</header>
+
+<main>
+    <div class="card">
+        <h2>🏁 Conditions météo en temps réel</h2>
+
+        <!-- Météo intégrée -->
+        <iframe
+            class="meteo-frame"
+            src="https://www.meteoblue.com/fr/meteo/widget/daily/n%C3%BCrburgring_allemagne_2861323?geoloc=fixed&days=3&tempunit=CELSIUS&windunit=KILOMETER_PER_HOUR&layout=dark"
+            loading="lazy">
+        </iframe>
+
+        <div class="explain">
+            La météo joue un rôle essentiel en endurance : pluie, vent et température
+            influencent l’adhérence, la stratégie et la sécurité des pilotes.
+        </div>
+    </div>
+
+    <footer>
+        Données météo en direct – Meteoblue
+    </footer>
+</main>
+
+</body>
+</html>
+
+
+    <section id="circuits" class="card">
+      <h2>Circuits emblématiques</h2>
+      <div class="grid">
+        <figure>
+          <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/ad/57/cf/circuit-des-24-heures.jpg?w=1200&h=-1&s=1" alt="Vue aérienne du Mans">
+          <figcaption>Vue aérienne du circuit du Mans.</figcaption>
+        </figure>
+        <figure>
+          <img src="https://th.bing.com/th/id/R.2a53afe12fa28b6e4970598a1268214c?rik=%2bFRCYrODOFxUZQ&riu=http%3a%2f%2fresc.deskline.net%2fimages%2fRPT%2f1%2f0e62cfc2-1250-4dc3-b750-01454b466e66%2f99%2fimage.jpg&ehk=SMRVYUdZYCvvMjPi5IpWz8CXSt1UpZRSznyED0RcK%2bM%3d&risl=&pid=ImgRaw&r=0" alt="Vue aérienne du Nürburgring">
+          <figcaption>Le Nürburgring — “L’Enfer vert” de l’endurance.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <link rel="stylesheet" href="style.css">
+<background-size: cover;       /image endurence.jpg/
+
+  </main>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Calendrier Endurance</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    :root{
+        --accent:#ff6b2c;
+        --accent2:#ffb347;
+        --bg-card:rgba(43, 24, 12, 0.85);
+        --text:#fff5e6;
+        --table-header:#ffb347;
+    }
+
+    body{
+        margin:0;
+        font-family:"Segoe UI", Arial, sans-serif;
+        background:url("image endurence.jpg") center/cover fixed no-repeat;
+        color:var(--text);
+    }
+
+    body::before{
+        content:"";
+        position:fixed;
+        inset:0;
+        background:rgba(20,10,0,0.65);
+        backdrop-filter:blur(3px);
+        z-index:-1;
+    }
+
+    main{
+        max-width:900px;
+        margin:2rem auto;
+        padding:1rem;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:2rem;
+    }
+
+    .card{
+        background:var(--bg-card);
+        padding:1.5rem;
+        border-radius:12px;
+        box-shadow:0 6px 15px rgba(0,0,0,0.5);
+    }
+
+    table{
+        width:100%;
+        border-collapse: collapse;
+        margin-top:1rem;
+    }
+
+    th, td{
+        padding:0.8rem;
+        text-align:center;
+        border-bottom:1px solid rgba(255,255,255,0.2);
+    }
+
+    th{
+        background:var(--table-header);
+        color:#000;
+        border-radius:5px 5px 0 0;
+    }
+
+    tr:hover{
+        background:rgba(255,107,44,0.2);
+    }
+
+    caption{
+        caption-side:top;
+        font-size:1.2rem;
+        margin-bottom:0.5rem;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<main>
+    <div class="card">
+        <h2>📅 Calendrier des courses d’endurance 2026</h2>
+
+        <table>
+            <caption>Prochains événements</caption>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Épreuve</th>
+                    <th>Pays / Circuit</th>
+                    <th>Durée</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>13-14 Février</td>
+                    <td>24 Heures de Daytona</td>
+                    <td>USA – Daytona</td>
+                    <td>24h</td>
+                </tr>
+                <tr>
+                    <td>20 Mars</td>
+                    <td>12 Heures de Sebring</td>
+                    <td>USA – Sebring</td>
+                    <td>12h</td>
+                </tr>
+                <tr>
+                    <td>16-17 Mai</td>
+                    <td>24 Heures du Mans</td>
+                    <td>France – Le Mans</td>
+                    <td>24h</td>
+                </tr>
+                <tr>
+                    <td>6 Juin</td>
+                    <td>6 Heures de Monza</td>
+                    <td>Italie – Monza</td>
+                    <td>6h</td>
+                </tr>
+                <tr>
+                    <td>4 Juillet</td>
+                    <td>6 Heures de Silverstone</td>
+                    <td>Royaume-Uni – Silverstone</td>
+                    <td>6h</td>
+                </tr>
+                <tr>
+                    <td>29 Août</td>
+                    <td>6 Heures de Fuji</td>
+                    <td>Japon – Fuji</td>
+                    <td>6h</td>
+                </tr>
+                <tr>
+                    <td>12 Septembre</td>
+                    <td>6 Heures de Bahreïn</td>
+                    <td>Bahreïn – Sakhir</td>
+                    <td>6h</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</main>
+
+</body>
+</html>
+
+
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Course d'endurance — par Arthur, Noa, Bastian et Martin 🏎️</p>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      var menuBtn = document.getElementById('menuBtn');
+      var nav = document.getElementById('mainNav');
+      if(menuBtn){
+        menuBtn.addEventListener('click', function(){
+          nav.classList.toggle('show');
+        });
+      }
+      var links = nav.querySelectorAll('a');
+      links.forEach(function(a){
+        a.addEventListener('click', function(){
+          links.forEach(x=>x.classList.remove('active'));
+          a.classList.add('active');
+          nav.classList.remove('show');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>

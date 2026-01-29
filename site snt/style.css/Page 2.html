@@ -1,0 +1,526 @@
+<h1>Bienvenue sur la page histoire</h1>
+
+<!-- file:///D:/1.0.html -->
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Histoire des courses d'endurance — Le Mans & Nürburgring</title>
+  <style>
+    :root{
+      --accent:#ff6b2c;
+      --accent2:#ffb347;
+      --muted:#fff5e6;
+      --card-bg:rgba(43, 24, 12, 0.85);
+      --max-width:980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Segoe UI", Arial, Helvetica, sans-serif;
+      color:var(--muted);
+      line-height:1.6;
+      -webkit-font-smoothing:antialiased;
+      background:url("image endurence.jpg") center/cover fixed no-repeat;
+      position:relative;
+    }
+
+    body::before{
+      content:"";
+      position:fixed;
+      top:0;left:0;right:0;bottom:0;
+      background:rgba(20,10,0,0.6);
+      backdrop-filter:blur(3px);
+      z-index:-1;
+    }
+
+    header{
+      background:linear-gradient(90deg, var(--accent) 0%, var(--accent2) 100%);
+      color:white;
+      box-shadow:0 2px 6px rgba(0,0,0,0.3);
+    }
+    header .bar{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:0.75rem 1rem;
+    }
+    header h1{
+      margin:0;
+      font-size:1.3rem;
+      letter-spacing:1px;
+    }
+    nav{
+      display:flex;
+      gap:0.6rem;
+      flex-wrap:wrap;
+    }
+    nav a{
+      color:white;
+      text-decoration:none;
+      padding:0.4rem 0.8rem;
+      border-radius:6px;
+      background:rgba(255,255,255,0.1);
+      transition:background 0.3s;
+    }
+    nav a:hover{background:rgba(255,255,255,0.3);}
+    nav a.active{
+      background:white;
+      color:var(--accent);
+      font-weight:bold;
+    }
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+    main{padding:1rem}
+
+    .card{
+      background:var(--card-bg);
+      padding:1.2rem;
+      border-radius:10px;
+      margin:1.2rem 0;
+      border:1px solid rgba(255,255,255,0.1);
+      box-shadow:0 3px 10px rgba(0,0,0,0.3);
+      transition:transform 0.2s ease;
+    }
+    .card:hover{transform:translateY(-3px);}
+    .hero{
+      background:linear-gradient(180deg, rgba(255,107,44,0.25), transparent);
+      text-align:center;
+    }
+    h2{
+      color:#fff;
+      margin-top:0;
+      text-shadow:0 2px 4px rgba(0,0,0,0.5);
+    }
+    ul{padding-left:1.1rem}
+    footer{
+      padding:1.5rem 0;
+      text-align:center;
+      color:#ffe6cc;
+      font-size:0.9rem;
+      background:linear-gradient(90deg, var(--accent) 0%, var(--accent2) 100%);
+      margin-top:2rem;
+    }
+
+    figure{margin:0}
+    img{
+      width:100%;
+      border-radius:10px;
+      margin-top:0.5rem;
+      box-shadow:0 4px 10px rgba(0,0,0,0.3);
+      transition:transform 0.3s;
+    }
+    img:hover{transform:scale(1.03);}
+    figcaption{
+      font-size:0.85rem;
+      text-align:center;
+      color:#ffe0b3;
+      margin-top:0.3rem;
+    }
+
+    .menu-toggle{
+      display:none;
+      background:transparent;
+      border:0;
+      color:white;
+      font-size:1.4rem;
+    }
+    @media (max-width:800px){
+      nav{
+        position:fixed;
+        top:56px;left:0;right:0;
+        background:rgba(40,20,5,0.96);
+        flex-direction:column;
+        padding:1rem;
+        display:none;
+      }
+      nav.show{display:flex;}
+      .menu-toggle{display:inline-block;}
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:1rem;
+    }
+    @media (max-width:700px){.grid{grid-template-columns:1fr;}}
+    .small{font-size:0.95rem;color:#ffe0b3}
+    a.link{color:var(--accent2);text-decoration:none;font-weight:bold}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="bar container">
+      <h1>🏁 L'Histoire des courses d'endurance</h1>
+      <button class="menu-toggle" aria-label="Menu" id="menuBtn">☰</button>
+      <nav id="mainNav" aria-label="Navigation principale">
+        <a href="Accueilh.html">Retour à l'accueil</a>
+        <a href="#histoire">Histoire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="page">
+    <section id="accueil" class="hero card">
+      <h2>🔥 L'Histoire des courses d'endurance 🔥</h2>
+      <p class="small">Les premières courses, les évolutions techniques, les héros de ces épreuves mythiques.</p>
+      <figure>
+        <img src="https://tse1.mm.bing.net/th/id/OIP.gyWE3BtYzkObkbTzjcFSFAHaDK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Les premières courses d'endurance">
+        
+L’Histoire des Courses d'Endurance
+
+Les courses d'endurance, ces épreuves où vitesse, stratégie et résistance s'entrelacent, trouvent leurs racines au début du 20ᵉ siècle, une époque où l’automobile était encore en pleine évolution. Ces courses ont été conçues pour tester non seulement la performance des voitures, mais aussi la résistance des pilotes à des défis extrêmes, tant physiques que techniques.
+<br>
+
+<br>
+
+Les Premières Courses d'Endurance
+
+Les premières courses d’endurance ont vu le jour en 1906, avec des épreuves comme la Course Paris-Madrid, un défi de 1 200 kilomètres qui allait mettre à l’épreuve les véhicules de l’époque. Si cette course fut marquée par des tragédies, elle posa les bases de ce qui allait devenir un genre à part entière dans le monde des sports mécaniques.
+
+Mais c’est les 24 Heures du Mans, fondées en 1923, qui incarneront véritablement la quintessence de l’endurance automobile. Cette course, qui se déroule sur le légendaire circuit de la Sarthe, est devenue le saint-graal de l’endurance. Les pilotes et les équipes s’affrontent pendant 24 heures non-stop, ce qui demande une maîtrise totale de la mécanique et une capacité physique hors du commun pour surmonter la fatigue.
+
+L’Âge d'Or de l'Endurance
+<br>
+<br>
+
+Les années 1950 et 1960 marquent un tournant dans l’histoire des courses d'endurance. C’est à cette époque que des légendes comme Juan Manuel Fangio, Jim Clark, et Stirling Moss se sont illustrés, non seulement en Formule 1, mais aussi sur des circuits comme Le Mans ou le Nürburgring. C'est aussi à cette époque que des voitures emblématiques telles que la Ford GT40, Ferrari 250 GTO, et la Porsche 917 ont pris place dans les garages des constructeurs.
+
+Les années 60 marquent une période de grande compétition, notamment avec l'affrontement légendaire entre Ford et Ferrari, culminant avec les victoires de Ford au Mans, qui ont fait basculer l’histoire de la course. Le film Le Mans '66 (2019), avec Christian Bale et Matt Damon, a d’ailleurs popularisé cet affrontement historique.
+
+Les Évolutions Techniques
+<br>
+<br>
+
+Au fil des décennies, les courses d'endurance ont été le terrain de jeu des technologies automobiles les plus avancées. Les progrès en matière de moteurs, de matériaux, et d'aérodynamique ont permis de repousser les limites de la vitesse et de la sécurité. L’introduction des voitures prototypes, comme les Audi R8 LMP et plus récemment les Toyota GR010 Hybrid, a redéfini la compétition.
+
+Aujourd'hui, la course d'endurance n’est plus seulement une question de vitesse pure, mais aussi de gestion des ressources : la stratégie de carburant, la gestion des pneus, et la coordination parfaite entre les membres d'une équipe sont devenus essentiels pour décrocher la victoire.
+
+L'Endurance Moderne et la Légende du Nürburgring
+<br>
+<br>
+
+L'un des plus célèbres circuits d’endurance, le Nürburgring, surnommé "l’Enfer Vert", est également un lieu mythique pour les amateurs de sport automobile. Il a accueilli de nombreuses épreuves d’endurance, et sa célèbre Nordschleife, avec ses 20,8 kilomètres de virages et de dénivelés, reste un véritable défi pour les pilotes et les véhicules.
+
+Les courses modernes comme le Championnat du Monde d’Endurance (WEC), qui inclut des événements comme les 6 Heures de Spa ou les 24 Heures du Nürburgring, continuent d'attirer les meilleurs pilotes et les plus grandes marques. La transition vers les voitures hybrides et l'intégration de technologies écologiques témoignent de l’évolution des courses d’endurance dans un monde où la performance doit désormais rimer avec respect de l'environnement.
+<br>
+<br>
+Conclusion
+
+L’histoire de l’endurance automobile est une saga de défis technologiques, de passions dévorantes et de courage humain. De Le Mans à Nürburgring, ces courses mythiques continuent de captiver les fans de sport automobile, en offrant un spectacle où la vitesse se mêle à l’art de la survie. Les héros qui ont écrit cette histoire – pilotes, ingénieurs et équipes – ont prouvé que l'endurance n'est pas seulement une question de rapidité, mais un véritable test de résistance et de stratégie.
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Frise chronologique – 24 Heures du Mans</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+  :root{
+    --accent:#ff6b2c;
+    --accent2:#ffb347;
+    --bg-card:rgba(43, 24, 12, 0.85);
+    --text:#fff5e6;
+  }
+
+  body{
+    font-family:"Segoe UI", Arial, sans-serif;
+    margin:0;
+    background:url("image endurence.jpg") center/cover fixed no-repeat;
+    color:var(--text);
+  }
+
+  body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(20,10,0,0.65);
+    backdrop-filter:blur(3px);
+    z-index:-1;
+  }
+
+  main{
+    max-width:900px;
+    margin:2rem auto;
+    padding:1rem;
+  }
+
+  h2{
+    text-align:center;
+    margin-bottom:2rem;
+  }
+
+  .timeline{
+    position: relative;
+    margin: 2rem 0;
+    padding-left: 20px;
+    border-left: 3px solid var(--accent);
+  }
+
+  .event{
+    position: relative;
+    margin-bottom: 2rem;
+    padding-left: 20px;
+  }
+
+  .event::before{
+    content:"";
+    position:absolute;
+    left:-12px;
+    top:5px;
+    width:20px;
+    height:20px;
+    background:var(--accent2);
+    border-radius:50%;
+    border:3px solid var(--accent);
+  }
+
+  .event h3{
+    margin:0 0 0.3rem 0;
+  }
+
+  .event p{
+    margin:0;
+    font-size:0.95rem;
+    line-height:1.3;
+  }
+
+  @media(max-width:600px){
+    .timeline{padding-left:15px;}
+    .event{padding-left:15px;}
+  }
+</style>
+</head>
+<body>
+
+<main>
+  <h2>🕒 Événements marquants du 24 Heures du Mans</h2>
+
+  <div class="timeline">
+    
+    <div class="event">
+      <h3>1923 – Première édition</h3>
+      <p>La toute première course des 24 Heures du Mans a lieu. La victoire revient à André Lagache et René Léonard sur une Chenard et Walcker Sport.</p>
+    </div>
+
+    <div class="event">
+      <h3>1966 – Domination Ford</h3>
+      <p>La Ford GT40 bat Ferrari et commence une période de domination américaine avec quatre victoires consécutives.</p>
+    </div>
+
+    <div class="event">
+      <h3>1969 – Départ de Jacky Ickx</h3>
+      <p>Jacky Ickx marche au départ pour protester contre le danger, une action devenue historique dans la course.</p>
+    </div>
+
+    <div class="event">
+      <h3>1991 – Première victoire pour Mazda</h3>
+      <p>Mazda remporte le Mans avec la RX-7, la seule voiture à moteur rotatif à gagner.</p>
+    </div>
+
+    <div class="event">
+      <h3>1997 – Premier succès de Tom Kristensen</h3>
+      <p>Tom Kristensen commence sa légende au Mans, qu’il marquera avec 9 victoires entre 1997 et 2013.</p>
+    </div>
+
+    <div class="event">
+      <h3>2012 – Victoire d’Audi R18 e-tron quattro</h3>
+      <p>Première victoire pour une voiture hybride au Mans, ouvrant l’ère moderne des technologies hybrides.</p>
+    </div>
+
+    <div class="event">
+      <h3>2019 – Victoire de Toyota</h3>
+      <p>Toyota remporte le Mans avec la GR010 Hybrid, symbolisant l’évolution des voitures d’endurance modernes.</p>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Vidéo explicative – Le Mans</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    :root{
+        --accent:#ff6b2c;
+        --accent2:#ffb347;
+        --bg-card:rgba(43, 24, 12, 0.85);
+        --text:#fff5e6;
+    }
+
+    body{
+        font-family:"Segoe UI", Arial, sans-serif;
+        margin:0;
+        background:url("image endurence.jpg") center/cover fixed no-repeat;
+        color:var(--text);
+    }
+
+    body::before{
+        content:"";
+        position:fixed;
+        inset:0;
+        background:rgba(20,10,0,0.65);
+        backdrop-filter:blur(3px);
+        z-index:-1;
+    }
+
+    main{
+        max-width:800px;
+        margin:2rem auto;
+        padding:1rem;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:2rem;
+    }
+
+    .video-link{
+        display:block;
+        position:relative;
+        width:100%;
+        max-width:640px;
+        margin:2rem auto;
+        border-radius:10px;
+        overflow:hidden;
+        cursor:pointer;
+        box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        transition:transform 0.3s;
+    }
+
+    .video-link:hover{
+        transform: scale(1.05);
+    }
+
+    .video-link img{
+        width:100%;
+        display:block;
+    }
+
+    .video-link::after{
+        content:"▶";
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+        font-size:4rem;
+        color:rgba(255,255,255,0.8);
+        text-shadow: 0 0 10px rgba(0,0,0,0.7);
+        pointer-events:none;
+    }
+
+</style>
+</head>
+<body>
+
+<main>
+    <h2>🎥 Vidéo explicative – 24 Heures du Mans</h2>
+
+    <a href="https://www.youtube.com/watch?v=t9KlfEB4M84" target="_blank" class="video-link">
+        <img src="https://img.youtube.com/vi/t9KlfEB4M84/hqdefault.jpg" alt="Vidéo explicative Le Mans">
+    </a>
+</main>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Vidéo explicative – Nürburgring</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    :root{
+        --accent:#ff6b2c;
+        --accent2:#ffb347;
+        --bg-card:rgba(43, 24, 12, 0.85);
+        --text:#fff5e6;
+    }
+
+    body{
+        font-family:"Segoe UI", Arial, sans-serif;
+        margin:0;
+        background:url("image endurence.jpg") center/cover fixed no-repeat;
+        color:var(--text);
+    }
+
+    body::before{
+        content:"";
+        position:fixed;
+        inset:0;
+        background:rgba(20,10,0,0.65);
+        backdrop-filter:blur(3px);
+        z-index:-1;
+    }
+
+    main{
+        max-width:800px;
+        margin:2rem auto;
+        padding:1rem;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:2rem;
+    }
+
+    .video-link{
+        display:block;
+        position:relative;
+        width:100%;
+        max-width:640px;
+        margin:2rem auto;
+        border-radius:10px;
+        overflow:hidden;
+        cursor:pointer;
+        box-shadow:0 5px 15px rgba(0,0,0,0.5);
+        transition:transform 0.3s;
+    }
+
+    .video-link:hover{
+        transform: scale(1.05);
+    }
+
+    .video-link img{
+        width:100%;
+        display:block;
+    }
+
+    .video-link::after{
+        content:"▶";
+        position:absolute;
+        top:50%;
+        left:50%;
+        transform:translate(-50%, -50%);
+        font-size:4rem;
+        color:rgba(255,255,255,0.8);
+        text-shadow: 0 0 10px rgba(0,0,0,0.7);
+        pointer-events:none;
+    }
+
+</style>
+</head>
+<body>
+
+<main>
+    <h2>🎥 Histoire du Nürburgring</h2>
+
+    <a href="https://www.youtube.com/watch?v=vVSwDITX5n4" target="_blank" class="video-link">
+        <img src="https://img.youtube.com/vi/vVSwDITX5n4/hqdefault.jpg" alt="Vidéo histoire Nürburgring">
+    </a>
+</main>
+
+</body>
+</html>
+
+
+</body>
+</html>
+
+
+</body>
+</html>

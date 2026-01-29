@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Règlement de l'endurance</title>
+</head>
+<body>
+
+<h1>Bienvenue sur la page règlement</h1>
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règlement — Course d’endurance FIA</title>
+
+  <style>
+    :root{
+      --accent:#ff6b2c;
+      --accent2:#ffb347;
+      --muted:#fff5e6;
+      --card-bg:rgba(43, 24, 12, 0.85);
+      --max-width:980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:"Segoe UI", Arial, sans-serif;
+      color:var(--muted);
+      background:url("image endurence.jpg") center/cover fixed no-repeat;
+    }
+    body::before{
+      content:"";
+      position:fixed;
+      inset:0;
+      background:rgba(20,10,0,0.6);
+      backdrop-filter:blur(3px);
+      z-index:-1;
+    }
+
+    header{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      color:white;
+    }
+    .bar{
+      max-width:var(--max-width);
+      margin:auto;
+      padding:0.9rem 1rem;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:0.5rem;
+      padding:0.4rem 0.8rem;
+      border-radius:6px;
+      background:rgba(255,255,255,0.15);
+    }
+    nav a:hover{background:rgba(255,255,255,0.3)}
+
+    main{
+      max-width:var(--max-width);
+      margin:auto;
+      padding:1rem;
+    }
+
+    .card{
+      background:var(--card-bg);
+      border-radius:10px;
+      padding:1.4rem;
+      margin:1.5rem 0;
+      box-shadow:0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    h2{
+      margin-top:0;
+      text-shadow:0 2px 4px rgba(0,0,0,0.6);
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:2fr 1fr;
+      gap:1rem;
+    }
+    @media(max-width:700px){
+      .grid{grid-template-columns:1fr}
+    }
+
+    img{
+      width:100%;
+      border-radius:10px;
+      background:white;
+      padding:0.5rem;
+    }
+
+    ul{
+      padding-left:1.2rem;
+    }
+
+    footer{
+      background:linear-gradient(90deg,var(--accent),var(--accent2));
+      text-align:center;
+      padding:1.2rem;
+      margin-top:2rem;
+      font-size:0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="bar">
+    <h1>📜 Règlement de l’endurance</h1>
+    <nav>
+      <a href="Accueilh.html">Retour à l'accueil</a>
+      <a href="#general">Général</a>
+      <a href="#securite">Sécurité</a>
+      <a href="#fia">FIA</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="card" id="general">
+    <h2>⚙️ Principes généraux du règlement</h2>
+    <p>
+      Les courses d’endurance sont régies par un règlement strict établi par la
+      <strong>Fédération Internationale de l’Automobile (FIA)</strong>.  
+      Ce règlement a pour objectif de garantir l’équité sportive, la sécurité des pilotes
+      et la fiabilité des voitures sur des épreuves de longue durée.
+    </p>
+
+    <p>
+      Contrairement aux courses classiques, l’endurance repose sur la notion de temps :
+      l’épreuve peut durer 6, 12 ou 24 heures. Le vainqueur est la voiture ayant parcouru
+      la plus grande distance dans le temps imparti.
+    </p>
+
+    <ul>
+      <li>Une voiture est partagée par plusieurs pilotes</li>
+      <li>Les relais sont limités pour éviter l’épuisement</li>
+      <li>Les stratégies de pneus et de carburant sont essentielles</li>
+    </ul>
+  </section>
+
+  <section class="card" id="securite">
+    <h2>🛡️ Sécurité et contrôles techniques</h2>
+    <p>
+      La sécurité est une priorité absolue dans les courses d’endurance. Avant chaque course,
+      les voitures subissent des contrôles techniques rigoureux afin de vérifier leur conformité.
+    </p>
+
+    <p>
+      Les pilotes doivent porter des équipements homologués FIA : combinaison ignifugée,
+      casque, gants, système HANS. Les voitures sont équipées d’arceaux de sécurité,
+      d’extincteurs embarqués et de systèmes de coupure électrique.
+    </p>
+
+    <ul>
+      <li>Respect strict des drapeaux et des zones de danger</li>
+      <li>Limitation de vitesse dans la voie des stands</li>
+      <li>Pénalités sévères en cas de conduite dangereuse</li>
+    </ul>
+  </section>
+
+  <section class="card" id="fia">
+    <h2>🏛️ Le rôle de la FIA</h2>
+
+    <div class="grid">
+      <div>
+        <p>
+          La <strong>FIA</strong> est l’organisme international chargé de superviser
+          les compétitions automobiles dans le monde entier. Elle établit les règlements,
+          homologue les circuits et veille au respect des règles pendant les épreuves.
+        </p>
+
+        <p>
+          En endurance, la FIA travaille en collaboration avec l’ACO (Automobile Club de l’Ouest)
+          pour organiser le Championnat du Monde d’Endurance (WEC).  
+          Cette coopération permet d’unifier les règles et d’assurer une compétition équitable
+          entre constructeurs.
+        </p>
+
+        <p>
+          Les décisions des commissaires FIA peuvent entraîner des pénalités,
+          des disqualifications ou des modifications du classement.
+        </p>
+      </div>
+
+      <div>
+        <img src="https://seeklogo.com/images/F/fia-federation-internationale-de-l-automobile-logo-E3098B9071-seeklogo.com.png" alt="Logo FIA">
+      </div>
+    </div>
+  </section>
+
+</main>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pneus & Drapeaux – Endurance</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+:root{
+    --accent:#ff6b2c;
+    --accent2:#ffb347;
+    --bg-card:rgba(43, 24, 12, 0.85);
+    --text:#fff5e6;
+}
+
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    color:var(--text);
+    background:url("image endurence.jpg") center/cover fixed no-repeat;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(20,10,0,0.65);
+    backdrop-filter:blur(3px);
+    z-index:-1;
+}
+
+main{
+    max-width:1000px;
+    margin:2rem auto;
+    padding:1rem;
+}
+
+h1, h2{
+    text-align:center;
+    margin-bottom:1rem;
+}
+
+.card{
+    background:var(--bg-card);
+    border-radius:12px;
+    padding:1.5rem;
+    margin:1.5rem 0;
+    box-shadow:0 6px 15px rgba(0,0,0,0.5);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:1rem;
+}
+
+@media(max-width:700px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+
+.flag{
+    width:100%;
+    padding-top:60%; /* ratio 5:3 */
+    border-radius:6px;
+    position:relative;
+    box-shadow:0 4px 10px rgba(0,0,0,0.5);
+}
+
+.flag div{
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+}
+
+/* Drapeaux */
+.red{background:red;}
+.yellow{background:yellow;}
+.blue{background:blue;}
+.black{background:black;}
+.checker{
+    background:
+      linear-gradient(90deg, #000 50%, #fff 50%) 0 0/50% 50% repeat,
+      linear-gradient(90deg, #000 50%, #fff 50%) 0 50%/50% 50% repeat;
+}
+
+/* Légendes */
+figcaption{
+    font-size:0.95rem;
+    color:#ffd9a0;
+    margin-top:0.5rem;
+    text-align:center;
+}
+figure{
+    margin:0;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+
+<main>
+    <h1>🏎️ Pneus et Drapeaux en course d’endurance</h1>
+
+    <!-- Section pneus simplifiée -->
+    <section class="card">
+        <h2>🔧 Pneus utilisés en endurance</h2>
+        <p>En endurance, le choix des pneus est crucial selon la météo et la durée de la course.</p>
+        <figure>
+            <img src="https://www.autohebdo.fr/app/uploads/2024/04/pneus-wec-2024-753x494.jpg" alt="Pneus Endurance WEC">
+            <figcaption>
+                Différents types de pneus utilisés en endurance : slicks pour le sec, intermédiaires pour conditions mixtes et pluie pour piste humide.
+            </figcaption>
+        </figure>
+    </section>
+
+    <!-- Section drapeaux -->
+    <section class="card">
+        <h2>🚩 Types de drapeaux et leur signification</h2>
+        <p>Les drapeaux informent les pilotes des conditions de piste et des incidents pendant la course.</p>
+        <div class="grid">
+            <figure>
+                <div class="flag red"></div>
+                <figcaption><strong>Rouge</strong> — Course arrêtée</figcaption>
+            </figure>
+            <figure>
+                <div class="flag yellow"></div>
+                <figcaption><strong>Jaune</strong> — Danger sur la piste</figcaption>
+            </figure>
+            <figure>
+                <div class="flag blue"></div>
+                <figcaption><strong>Bleu</strong> — Laisser passer</figcaption>
+            </figure>
+            <figure>
+                <div class="flag black"></div>
+                <figcaption><strong>Noir</strong> — Sanction au stand</figcaption>
+            </figure>
+            <figure>
+                <div class="flag checker"></div>
+                <figcaption><strong>Damier</strong> — Fin de course</figcaption>
+            </figure>
+        </div>
+    </section>
+
+</main>
+</body>
+</html>
+
+<footer>
+  © 2025 Course d’endurance — Arthur, Noa, Bastian et Martin 🏎️
+</footer>
+
+</body>
+</html>
+
+
+</body>
+</html>
